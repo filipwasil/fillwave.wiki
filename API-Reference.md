@@ -1,5 +1,3 @@
-## Getting started
-
 ### Naming prefixes
 
  - T  :  Template
