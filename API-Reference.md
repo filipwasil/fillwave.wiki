@@ -1,6 +1,6 @@
 ## Getting started
 
-# Naming prefixes
+### Naming prefixes
 
  - T  :  Template
  - I  :  Interface
