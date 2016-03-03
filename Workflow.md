@@ -34,6 +34,6 @@ In case of any problems let me know.
 
 [f[i[l[l[w[a[v[e[@[g[m[a[i[l[.[c[o[m
 
-## Ticket management
+## Project management
 
 https://zube.io/boards/43120442
