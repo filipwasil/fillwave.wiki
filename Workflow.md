@@ -33,3 +33,7 @@ and clone the repo (press the "ssh" tab to generate the link)
 In case of any problems let me know.
 
 [f[i[l[l[w[a[v[e[@[g[m[a[i[l[.[c[o[m
+
+## Ticket management
+
+https://zube.io/boards/43120442
