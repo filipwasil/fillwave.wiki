@@ -18,13 +18,21 @@ and clone the repo (press the "ssh" tab to generate the link)
 
 2.1) Write some great code
 
-2.2) Pushing to dev_master branch:
+2.2) Push to dev_master branch:
 
 git push  ssh://<USER>@review.gerrithub.io:29418/filipwasil/fillwave <CHANGES>:refs/for/dev_master
 
-<USER> -> gerrithub user (ex: filipwasil)
+<USER> -> gerrithub user name
 <CHANGES> -> your changes (HEAD~100, HEAD^^^^, HEAD, branch name or whatever)
-<REMOTE_BRANCH> -> branch you want to add the changes to. We always use **dev_master** here
 
-2.3) To update a patchset do
+2.3) Update a patchset if you need:
 
+git push ssh://filipwasil@review.gerrithub.io:29418/filipwasil/fillwave HEAD:refs/for/changes/<CHANGE>
+
+<CHANGE> -> usually something like "04/265104". You get get this number by choosing download tab, and copy from one of the links
+
+In case of any problems let me know.
+
+Have a great day,
+
+Filip
