@@ -20,12 +20,14 @@ and clone the repo (press the "ssh" tab to generate the link)
 
 * Push to dev_master branch:
 
-    git push  ssh://<USER>@review.gerrithub.io:29418/filipwasil/fillwave <CHANGES>:refs/for/dev_master
+    git push  ssh://<USER>@review.gerrithub.io:29418/filipwasil/fillwave CHANGES:refs/for/dev_master
 
 * Update a patchset if you need:
 
-    git push ssh://filipwasil@review.gerrithub.io:29418/filipwasil/fillwave <CHANGES>:/for/changes/<CHANGE>
+    git push ssh://filipwasil@review.gerrithub.io:29418/filipwasil/fillwave CHANGES:/for/changes/CHANGE_CODE
+
+* After successfull review your commit will be merged to dev_master and CI builds will be trigerred
+* After successfull builds your change is going to be pushed to master
 
 In case of any problems let me know.
-
 [f[i[l[l[w[a[v[e[@[g[m[a[i[l[.[c[o[m
