@@ -2,11 +2,11 @@
 
 * Use your github account to sign up into gerrithub
 
-* Send me your gerrithub username and your ssh public key
+* Send me your gerrithub username
 
  You will be added to **Fillwave_developers** group.
 
-## Clone the repo
+## Clone the repo from gerrithub remote
 
 * After you are logged to gerrithub you should enter this page:
 
@@ -20,11 +20,11 @@ and clone the repo (press the "ssh" tab to generate the link)
 
 * Push to dev_master branch:
 
-    git push  ssh://<USER>@review.gerrithub.io:29418/filipwasil/fillwave <CHANGES>:refs/for/dev_master
+    git push  ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:refs/for/dev_master
 
 * Update a patchset if you need:
 
-    git push ssh://<USER>@review.gerrithub.io:29418/filipwasil/fillwave <CHANGES>:/for/changes/CHANGE_CODE
+    git push ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:/for/changes/CHANGE_CODE
 
 * After successfull review your commit will be merged to dev_master and CI builds will be trigerred
 * After successfull builds your change is going to be pushed to master
