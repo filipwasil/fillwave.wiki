@@ -14,15 +14,19 @@ https://review.gerrithub.io/#/admin/projects/filipwasil/fillwave
 
 and clone the repo (press the "ssh" tab to generate the link)
 
+Not that you should have the remote from gerrithub (Not from github)
+
 ## Workflow
 
 * Write some great code
 
-* Push to dev_master branch:
+* Push to dev_master branch on gerrit remote :
 
     git push  ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:refs/for/dev_master
 
-* Update a patchset if you need:
+* Update a patchset if you need by amending the local commit:
+
+    git commit --amend
 
     git push ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:/for/changes/CHANGE_CODE
 
