@@ -29,13 +29,13 @@ Note that you should have the remote from **gerrithub** (**Not from github**)
 
 * Push to dev_master branch on gerrit remote :
 
-    git push  ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:refs/for/dev_master
+`    git push  ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:refs/for/dev_master`
 
 * Update a patchset if you need by amending the local commit:
 
-    git commit --amend
+`    git commit --amend`
 
-    git push ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:/for/changes/CHANGE_CODE
+`    git push ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:/for/changes/CHANGE_CODE`
 
 * After successfull review your commit will be merged to dev_master and CI builds will be trigerred
 * After successfull builds your change is going to be pushed to master
