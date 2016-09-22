@@ -45,10 +45,6 @@ In case of any problems let me know.
 
 [f[i[l[l[w[a[v[e[@[g[m[a[i[l[.[c[o[m
 
-## Project management
-
-https://zube.io/boards/43120442
-
 ## Quick links:
 
 Team chat: [![Join the chat at https://gitter.im/filipwasil/fillwave](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/filipwasil/fillwave?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
