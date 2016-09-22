@@ -1,18 +1,18 @@
 ## Get ready
 
-* Use your github account to sign up into gerrithub
+* Use your github account to sign up into:
+* https://review.gerrithub.io
+* https://zube.io/
+
+## Setup repo from gerrithub
+
+* Send me your github email, so i can add you to **Fillwave_developers** group on gerrithub
 * Upload to gerrithub your public ssh key
-* Send me your gerrithub username, so i can add you to **Fillwave_developers** group.
+* clone repo:
 
-## Clone the repo from gerrithub remote
+`git clone ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave`
 
-* After you are logged to gerrithub you should enter this page:
-
-https://review.gerrithub.io/#/admin/projects/filipwasil/fillwave
-
-and clone the repo (press the "ssh" tab to generate the link)
-
-Not that you should have the remote from gerrithub (Not from github)
+Note that you should have the remote from **gerrithub** (**Not from github**)
 
 ## Workflow
 
