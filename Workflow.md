@@ -1,10 +1,8 @@
 ## Get ready
 
 * Use your github account to sign up into gerrithub
-
-* Send me your gerrithub username
-
- You will be added to **Fillwave_developers** group.
+* Upload to gerrithub your public ssh key
+* Send me your gerrithub username, so i can add you to **Fillwave_developers** group.
 
 ## Clone the repo from gerrithub remote
 
@@ -41,3 +39,16 @@ In case of any problems let me know.
 ## Project management
 
 https://zube.io/boards/43120442
+
+## Quick links:
+
+### Gerrit clone repo 
+git clone ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave
+### Gerrit all commits
+https://review.gerrithub.io/#/q/project:filipwasil/fillwave
+### Gerrit all opened reviews
+https://review.gerrithub.io/#/q/project:filipwasil/fillwave
+### Zube sprint board
+https://zube.io/projects/2082/sprintboard
+### Gitter team chat
+[![Join the chat at https://gitter.im/filipwasil/fillwave](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/filipwasil/fillwave?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
