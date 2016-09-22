@@ -10,7 +10,7 @@
 
 #### Zube
 
-* Log in: https://zube.io/
+* Log in: https://zube.io
 * Approve email invitation
 
 #### Gerrithub
