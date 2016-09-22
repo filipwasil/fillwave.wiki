@@ -4,9 +4,19 @@
 * https://review.gerrithub.io
 * https://zube.io/
 
-## Setup repo from gerrithub
+## Github
 
-* Send me your github email, so i can add you to **Fillwave_developers** group on gerrithub
+* Let me know your github name.
+* Approve email invitation.
+
+## Zube
+
+* Let me know after you will log in (Do not create any project). Just wait until I will add you to Fillwave.
+* Approve email invitation.
+
+## Gerrithub
+
+* Send me your github email
 * Upload to gerrithub your public ssh key
 * clone repo:
 
