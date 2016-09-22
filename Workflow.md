@@ -4,17 +4,17 @@
 * https://review.gerrithub.io
 * https://zube.io/
 
-## Github
+#### Github
 
-* Let me know your github name.
-* Approve email invitation.
+* Send me your github name
+* Approve email invitation
 
-## Zube
+#### Zube
 
-* Let me know after you will log in (Do not create any project). Just wait until I will add you to Fillwave.
-* Approve email invitation.
+* Log in
+* Approve email invitation
 
-## Gerrithub
+#### Gerrithub
 
 * Send me your github email
 * Upload to gerrithub your public ssh key
@@ -23,6 +23,8 @@
 `git clone ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave`
 
 Note that you should have the remote from **gerrithub** (**Not from github**)
+
+... and that's it.
 
 ## Workflow
 
