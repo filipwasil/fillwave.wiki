@@ -1,17 +1,16 @@
 ## Get ready
 
-* Use your github account to sign up into:
-* https://review.gerrithub.io
-* https://zube.io/
+* Use your github account to sign in into **Ziba** and **Gerrithub**.
 
 #### Github
 
+* Log in: https://review.gerrithub.io
 * Send me your github name
 * Approve email invitation
 
 #### Zube
 
-* Log in
+* Log in: https://zube.io/
 * Approve email invitation
 
 #### Gerrithub
@@ -23,8 +22,6 @@
 `git clone ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave`
 
 Note that you should have the remote from **gerrithub** (**Not from github**)
-
-... and that's it.
 
 ## Workflow
 
@@ -54,13 +51,10 @@ https://zube.io/boards/43120442
 
 ## Quick links:
 
-### Gerrit clone repo 
-git clone ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave
-### Gerrit all commits
-https://review.gerrithub.io/#/q/project:filipwasil/fillwave
-### Gerrit all opened reviews
-https://review.gerrithub.io/#/q/project:filipwasil/fillwave
-### Zube sprint board
-https://zube.io/projects/2082/sprintboard
-### Gitter team chat
-[![Join the chat at https://gitter.im/filipwasil/fillwave](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/filipwasil/fillwave?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Team chat: [![Join the chat at https://gitter.im/filipwasil/fillwave](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/filipwasil/fillwave?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+Commits history: https://review.gerrithub.io/#/q/project:filipwasil/fillwave
+
+Opened reviews: https://review.gerrithub.io/#/q/project:filipwasil/fillwave
+
+Sprint board: https://zube.io/projects/2082/sprintboard
