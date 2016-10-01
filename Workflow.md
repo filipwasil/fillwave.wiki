@@ -27,6 +27,8 @@ Note that you should have the remote from **gerrithub** (**Not from github**)
 
 * Write some great code
 
+* auto-format you code with **formatter.sh** (Must be run from inside scripts directory)
+
 * Push to dev_master branch on gerrit remote :
 
 `    git push  ssh://YOUR_USER@review.gerrithub.io:29418/filipwasil/fillwave YOUR_CHANGES:refs/for/dev_master`
