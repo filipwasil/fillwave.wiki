@@ -4,4 +4,6 @@
 
 -- Naming --
 
-- class field names: mExampleField
+- class field: mExampleField
+- source file: SomethingCool.cpp
+- header file: SomethingCool.h
