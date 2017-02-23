@@ -10,17 +10,19 @@
 
 -- Indents --
 
-if (condition) {
+-- Indents --
 
-}
+    if (condition) {
+    
+    }
 
-switch (var) {
-    case 1:
-        break;
-    default:
-        break;
-}
+    switch (var) {
+        case 1:
+            break;
+        default:
+            break;
+    }
 
-void foo () {
-    // code
-}
+    void foo () {
+        // code
+    }
