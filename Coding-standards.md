@@ -7,3 +7,20 @@
 - class field: mExampleField
 - source file: SomethingCool.cpp
 - header file: SomethingCool.h
+
+-- Indents --
+
+if (condition) {
+
+}
+
+switch (var) {
+    case 1:
+        break;
+    default:
+        break;
+}
+
+void foo () {
+    // code
+}
