@@ -27,7 +27,7 @@ Note that you should have the remote from **gerrithub** (**Not from github**)
 
 * Write some great code
 
-* auto-format you code with **formatter.sh** (Must be run from inside scripts directory)
+* If using CLion, please use doc/coding_standards/Fillwave.xml to import coding standards
 
 * Push to dev_master branch on gerrit remote :
 
