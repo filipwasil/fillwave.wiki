@@ -4,7 +4,7 @@
 
 #### Github
 
-* Send me your github name
+* Send me your github name and email
 
 #### Zube
 
