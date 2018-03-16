@@ -4,17 +4,16 @@
 
 #### Github
 
-* Log in: https://review.gerrithub.io
 * Send me your github name
-* Approve email invitation
 
 #### Zube
 
-* Log in: https://zube.io
+* Log in: https://zube.io with github credentials
 * Approve email invitation
 
 #### Gerrithub
 
+* Log in: https://review.gerrithub.io
 * Send me your github email
 * Upload to gerrithub your public ssh key
 * clone repo:
